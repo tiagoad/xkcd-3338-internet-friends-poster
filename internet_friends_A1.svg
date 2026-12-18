@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="841mm" height="594mm" viewBox="0 0 841 594" version="1.1">
+  <defs>
+    <image id="comic" x="0" y="0" width="1480" height="24866" xlink:href="internet_friends_2x.png"/>
+    <clipPath id="crop-1-01" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="1480" height="380"/></clipPath>
+    <clipPath id="crop-1-02" clipPathUnits="userSpaceOnUse"><rect x="0" y="380" width="1480" height="389"/></clipPath>
+    <clipPath id="crop-1-03" clipPathUnits="userSpaceOnUse"><rect x="0" y="769" width="1480" height="388"/></clipPath>
+    <clipPath id="crop-1-04" clipPathUnits="userSpaceOnUse"><rect x="0" y="1157" width="1480" height="456"/></clipPath>
+    <clipPath id="crop-1-05" clipPathUnits="userSpaceOnUse"><rect x="0" y="1613" width="1480" height="456"/></clipPath>
+    <clipPath id="crop-1-06" clipPathUnits="userSpaceOnUse"><rect x="0" y="2069" width="1480" height="456"/></clipPath>
+    <clipPath id="crop-1-07" clipPathUnits="userSpaceOnUse"><rect x="0" y="2525" width="1480" height="456"/></clipPath>
+    <clipPath id="crop-1-08" clipPathUnits="userSpaceOnUse"><rect x="0" y="2981" width="1480" height="514"/></clipPath>
+    <clipPath id="crop-1-09" clipPathUnits="userSpaceOnUse"><rect x="0" y="3495" width="1480" height="456"/></clipPath>
+    <clipPath id="crop-1-10" clipPathUnits="userSpaceOnUse"><rect x="0" y="3951" width="1480" height="456"/></clipPath>
+    <clipPath id="crop-1-11" clipPathUnits="userSpaceOnUse"><rect x="0" y="4407" width="1480" height="448"/></clipPath>
+    <clipPath id="crop-2-01" clipPathUnits="userSpaceOnUse"><rect x="0" y="4871" width="1480" height="448"/></clipPath>
+    <clipPath id="crop-2-02" clipPathUnits="userSpaceOnUse"><rect x="0" y="5319" width="1480" height="512"/></clipPath>
+    <clipPath id="crop-2-03" clipPathUnits="userSpaceOnUse"><rect x="0" y="5831" width="1480" height="456"/></clipPath>
+    <clipPath id="crop-2-04" clipPathUnits="userSpaceOnUse"><rect x="0" y="6287" width="1480" height="3560"/></clipPath>
+    <clipPath id="crop-3-01" clipPathUnits="userSpaceOnUse"><rect x="0" y="9849" width="1480" height="319"/></clipPath>
+    <clipPath id="crop-3-02" clipPathUnits="userSpaceOnUse"><rect x="0" y="10168" width="1480" height="448"/></clipPath>
+    <clipPath id="crop-3-03" clipPathUnits="userSpaceOnUse"><rect x="0" y="10616" width="1480" height="985"/></clipPath>
+    <clipPath id="crop-3-04" clipPathUnits="userSpaceOnUse"><rect x="0" y="11601" width="1480" height="456"/></clipPath>
+    <clipPath id="crop-3-05" clipPathUnits="userSpaceOnUse"><rect x="0" y="12057" width="1480" height="811"/></clipPath>
+    <clipPath id="crop-3-06" clipPathUnits="userSpaceOnUse"><rect x="0" y="12868" width="1480" height="780"/></clipPath>
+    <clipPath id="crop-3-07" clipPathUnits="userSpaceOnUse"><rect x="0" y="13648" width="1480" height="780"/></clipPath>
+    <clipPath id="crop-3-08" clipPathUnits="userSpaceOnUse"><rect x="0" y="14428" width="1480" height="448"/></clipPath>
+    <clipPath id="crop-4-01" clipPathUnits="userSpaceOnUse"><rect x="0" y="14892" width="1480" height="448"/></clipPath>
+    <clipPath id="crop-4-02" clipPathUnits="userSpaceOnUse"><rect x="0" y="15340" width="1480" height="394"/></clipPath>
+    <clipPath id="crop-4-03" clipPathUnits="userSpaceOnUse"><rect x="0" y="15734" width="1480" height="456"/></clipPath>
+    <clipPath id="crop-4-04" clipPathUnits="userSpaceOnUse"><rect x="0" y="16190" width="1480" height="456"/></clipPath>
+    <clipPath id="crop-4-05" clipPathUnits="userSpaceOnUse"><rect x="0" y="16646" width="1480" height="456"/></clipPath>
+    <clipPath id="crop-4-06" clipPathUnits="userSpaceOnUse"><rect x="0" y="17102" width="1480" height="456"/></clipPath>
+    <clipPath id="crop-4-07" clipPathUnits="userSpaceOnUse"><rect x="0" y="17558" width="1480" height="393"/></clipPath>
+    <clipPath id="crop-4-08" clipPathUnits="userSpaceOnUse"><rect x="0" y="17951" width="1480" height="604"/></clipPath>
+    <clipPath id="crop-4-09" clipPathUnits="userSpaceOnUse"><rect x="0" y="18555" width="1480" height="456"/></clipPath>
+    <clipPath id="crop-4-10" clipPathUnits="userSpaceOnUse"><rect x="0" y="19011" width="1480" height="394"/></clipPath>
+    <clipPath id="crop-4-11" clipPathUnits="userSpaceOnUse"><rect x="0" y="19405" width="1480" height="386"/></clipPath>
+    <clipPath id="crop-5-01" clipPathUnits="userSpaceOnUse"><rect x="0" y="19807" width="1480" height="5059"/></clipPath>
+  </defs>
+  <rect id="paper" width="841" height="594" fill="white"/>
+  <g id="column-1" inkscape:groupmode="layer" inkscape:label="Column 1" transform="translate(22.0 39.6062837838) scale(0.10175675675676)">
+    <use id="strip-1-01" xlink:href="#comic" transform="translate(0 0.00000000)" clip-path="url(#crop-1-01)"/>
+    <use id="strip-1-02" xlink:href="#comic" transform="translate(0 20.40000000)" clip-path="url(#crop-1-02)"/>
+    <use id="strip-1-03" xlink:href="#comic" transform="translate(0 40.80000000)" clip-path="url(#crop-1-03)"/>
+    <use id="strip-1-04" xlink:href="#comic" transform="translate(0 61.20000000)" clip-path="url(#crop-1-04)"/>
+    <use id="strip-1-05" xlink:href="#comic" transform="translate(0 81.60000000)" clip-path="url(#crop-1-05)"/>
+    <use id="strip-1-06" xlink:href="#comic" transform="translate(0 102.00000000)" clip-path="url(#crop-1-06)"/>
+    <use id="strip-1-07" xlink:href="#comic" transform="translate(0 122.40000000)" clip-path="url(#crop-1-07)"/>
+    <use id="strip-1-08" xlink:href="#comic" transform="translate(0 142.80000000)" clip-path="url(#crop-1-08)"/>
+    <use id="strip-1-09" xlink:href="#comic" transform="translate(0 163.20000000)" clip-path="url(#crop-1-09)"/>
+    <use id="strip-1-10" xlink:href="#comic" transform="translate(0 183.60000000)" clip-path="url(#crop-1-10)"/>
+    <use id="strip-1-11" xlink:href="#comic" transform="translate(0 204.00000000)" clip-path="url(#crop-1-11)"/>
+  </g>
+  <g id="column-2" inkscape:groupmode="layer" inkscape:label="Column 2" transform="translate(183.6 39.6062837838) scale(0.10175675675676)">
+    <use id="strip-2-01" xlink:href="#comic" transform="translate(0 -4871.00000000)" clip-path="url(#crop-2-01)"/>
+    <use id="strip-2-02" xlink:href="#comic" transform="translate(0 -4843.33333333)" clip-path="url(#crop-2-02)"/>
+    <use id="strip-2-03" xlink:href="#comic" transform="translate(0 -4815.66666667)" clip-path="url(#crop-2-03)"/>
+    <use id="strip-2-04" xlink:href="#comic" transform="translate(0 -4788.00000000)" clip-path="url(#crop-2-04)"/>
+  </g>
+  <g id="column-3" inkscape:groupmode="layer" inkscape:label="Column 3" transform="translate(345.2 39.6062837838) scale(0.10175675675676)">
+    <use id="strip-3-01" xlink:href="#comic" transform="translate(0 -9849.00000000)" clip-path="url(#crop-3-01)"/>
+    <use id="strip-3-02" xlink:href="#comic" transform="translate(0 -9844.42857143)" clip-path="url(#crop-3-02)"/>
+    <use id="strip-3-03" xlink:href="#comic" transform="translate(0 -9839.85714286)" clip-path="url(#crop-3-03)"/>
+    <use id="strip-3-04" xlink:href="#comic" transform="translate(0 -9835.28571429)" clip-path="url(#crop-3-04)"/>
+    <use id="strip-3-05" xlink:href="#comic" transform="translate(0 -9830.71428571)" clip-path="url(#crop-3-05)"/>
+    <use id="strip-3-06" xlink:href="#comic" transform="translate(0 -9826.14285714)" clip-path="url(#crop-3-06)"/>
+    <use id="strip-3-07" xlink:href="#comic" transform="translate(0 -9821.57142857)" clip-path="url(#crop-3-07)"/>
+    <use id="strip-3-08" xlink:href="#comic" transform="translate(0 -9817.00000000)" clip-path="url(#crop-3-08)"/>
+  </g>
+  <g id="column-4" inkscape:groupmode="layer" inkscape:label="Column 4" transform="translate(506.8 39.6062837838) scale(0.10175675675676)">
+    <use id="strip-4-01" xlink:href="#comic" transform="translate(0 -14892.00000000)" clip-path="url(#crop-4-01)"/>
+    <use id="strip-4-02" xlink:href="#comic" transform="translate(0 -14876.00000000)" clip-path="url(#crop-4-02)"/>
+    <use id="strip-4-03" xlink:href="#comic" transform="translate(0 -14860.00000000)" clip-path="url(#crop-4-03)"/>
+    <use id="strip-4-04" xlink:href="#comic" transform="translate(0 -14844.00000000)" clip-path="url(#crop-4-04)"/>
+    <use id="strip-4-05" xlink:href="#comic" transform="translate(0 -14828.00000000)" clip-path="url(#crop-4-05)"/>
+    <use id="strip-4-06" xlink:href="#comic" transform="translate(0 -14812.00000000)" clip-path="url(#crop-4-06)"/>
+    <use id="strip-4-07" xlink:href="#comic" transform="translate(0 -14796.00000000)" clip-path="url(#crop-4-07)"/>
+    <use id="strip-4-08" xlink:href="#comic" transform="translate(0 -14780.00000000)" clip-path="url(#crop-4-08)"/>
+    <use id="strip-4-09" xlink:href="#comic" transform="translate(0 -14764.00000000)" clip-path="url(#crop-4-09)"/>
+    <use id="strip-4-10" xlink:href="#comic" transform="translate(0 -14748.00000000)" clip-path="url(#crop-4-10)"/>
+    <use id="strip-4-11" xlink:href="#comic" transform="translate(0 -14732.00000000)" clip-path="url(#crop-4-11)"/>
+  </g>
+  <g id="column-5" inkscape:groupmode="layer" inkscape:label="Column 5" transform="translate(668.4 39.6062837838) scale(0.10175675675676)">
+    <use id="strip-5-01" xlink:href="#comic" transform="translate(0 -19807.00000000)" clip-path="url(#crop-5-01)"/>
+  </g>
+  <g id="border" inkscape:groupmode="layer" inkscape:label="Comic border">
+    <rect id="comic-frame" x="15.4" y="33.0062837838" width="810.2" height="527.9874324324"
+          fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="miter"/>
+  </g>
+  <g id="heading" inkscape:groupmode="layer" inkscape:label="Title"
+     font-family="Lucida, Helvetica, sans-serif" font-weight="800">
+    <text x="420.5" y="22.88" text-anchor="middle" font-size="18" aria-label="Internet Friends">I<tspan font-size="14.4">NTERNET</tspan> F<tspan font-size="14.4">RIENDS</tspan></text>
+  </g>
+  <g id="credits" inkscape:groupmode="layer" inkscape:label="Source and license"
+     font-family="Lucida, Helvetica, sans-serif" font-size="7" font-weight="800">
+    <a xlink:href="https://xkcd.com/3338/" xlink:title="Internet Friends by Randall Munroe" target="_blank">
+      <text x="415.3" y="578.57" text-anchor="end">https://xkcd.com/3338/</text>
+    </a>
+    <a xlink:href="https://creativecommons.org/licenses/by-nc/2.5/" target="_blank"
+       xlink:title="Creative Commons Attribution-NonCommercial 2.5 License" transform="translate(429.3 572.87)">
+      <use id="icon-cc" x="0" y="0" width="6.4" height="6.4" xlink:href="icons/cc.svg#icon"/>
+      <use id="icon-by" x="8" y="0" width="6.4" height="6.4" xlink:href="icons/by.svg#icon"/>
+      <use id="icon-nc" x="16" y="0" width="6.4" height="6.4" xlink:href="icons/nc.svg#icon"/>
+      <text x="26" y="5.7">CC BY-NC 2.5</text>
+    </a>
+  </g>
+</svg>

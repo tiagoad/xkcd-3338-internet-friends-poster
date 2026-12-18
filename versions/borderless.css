@@ -1,0 +1,11 @@
+#border {
+  display: none;
+}
+
+#heading {
+  transform: translateY(2px);
+}
+
+#credits {
+  transform: translateY(-3.75px);
+}
